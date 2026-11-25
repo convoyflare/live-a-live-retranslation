@@ -58,3 +58,7 @@
 ## Optional variant (2026-11-25)
 - tools/variant_official_terms.py + build.py --official-terms: official skill and item names (1,806/1,806), references swapped, rock hints adapted
   (tiger and dragon, wise fox). Zip _OfficialTerms, 0 wrong. Not run in game. Main build: Pogo sound names made readable.
+
+## Two versions (2026-11-25)
+- Main (purists) and Story Only (guide users; tools/variant_story_only.py, loc/variant_story_only.json, check_story_only.py, build.py --story-only).
+  Story Only: cold-read beside stock text, findings fixed. Not run in game. Official Terms variant removed.
