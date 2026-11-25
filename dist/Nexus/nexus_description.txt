@@ -1,0 +1,31 @@
+A new English translation of LIVE A LIVE (HD-2D, Steam), made from the game's Japanese script.
+
+[b]What it changes[/b]
+[list]
+[*]Story, menus, skills, items, enemies, places, tutorials and tips (9,480 lines)
+[*]Follows the meaning and tone of the Japanese
+[*]Personal names keep the official English; descriptive names are literal
+[*]Skills and items follow the Japanese names
+[/list]
+
+[b]Install[/b]
+[list=1]
+[*]Extract the zip into the game folder (the one with LIVEALIVE.exe).
+[*]In Steam: right-click the game > Properties > General > Launch Options, and enter [b]-fileopenlog[/b]
+[*]Set the text language to English and start the game from Steam.
+[/list]
+The launch option is part of the game's engine and turns off its pak signature check; without it, or a signature bypass, the mod is ignored.
+
+[b]Uninstall[/b]
+Delete zz_LALRetrans_P.pak and clear the launch option.
+
+[b]Limits[/b]
+[list]
+[*]English voices follow the official script and will often differ from the text. Japanese voices fit better.
+[*]Text in images and videos, staff credits and a few English-only labels are unchanged.
+[*]Not played through from start to finish. Text widths were checked by measurement, not on every screen.
+[*]One version; no further support planned.
+[/list]
+
+[b]AI disclosure[/b]
+Translated and checked with AI (Claude) from the Japanese text.
