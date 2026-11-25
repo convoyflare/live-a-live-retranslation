@@ -1,10 +1,10 @@
-LIVE A LIVE - Faithful English Retranslation 1.0 (Official Skill and Item Names)
+LIVE A LIVE - Faithful English Retranslation 1.0 (Story Only)
 For the HD-2D version on Steam (app 2014380, build 10717762).
 
 WHAT IT DOES
-Replaces the English text with a new translation made from the game's Japanese script: story, menus, skills, items,
-enemies, places, tutorials and tips. In this version skill and item names keep the official English, so guides match. Personal names keep the official English; names that are descriptions are literal
-(for example "Demon King" instead of "Lord of Dark").
+Replaces only the story and dialogue with a new translation made from the Japanese script. Menus, skills, items,
+enemies, places, speaker names, tips and tutorials stay official, and the story uses the official names, so English
+guides and wikis match. For a full retranslation, use the main file instead. Install only one of the two.
 
 INSTALL
 1. Extract the zip into the game's install folder (the one containing LIVEALIVE.exe). It adds one file:
@@ -24,6 +24,6 @@ NOTES
   counterpart are unchanged.
 - The translation, review and checks were done by AI (Claude) working from the Japanese. It has not been played
   through from start to finish. Some puns do not carry over. Puzzle passwords and answers match the official
-  English, so existing guides still work for them. Some place and enemy names differ from English guides.
+  English, so existing guides still work for them.
 - Text widths were checked against the official English using one of the game's fonts, not on every screen.
 - No original game files are included or changed.

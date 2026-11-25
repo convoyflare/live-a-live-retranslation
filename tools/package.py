@@ -11,4 +11,4 @@ def make(name, pak, readme):
         assert o.testzip() is None and chr(92) not in "".join(o.namelist()) and all(o.read(n) == p.read_bytes() for n, p in F.items())
         print(z.name, z.stat().st_size, o.namelist())
 make("LAL_Faithful_Retranslation_1.0.zip", "build/zz_LALRetrans_P.pak", "dist/Nexus/README.txt")
-make("LAL_Faithful_Retranslation_1.0_OfficialTerms.zip", "build/official_terms/zz_LALRetrans_P.pak", "dist/Nexus/README_OfficialTerms.txt")
+make("LAL_Faithful_Retranslation_1.0_StoryOnly.zip", "build/story_only/zz_LALRetrans_P.pak", "dist/Nexus/README_StoryOnly.txt")
