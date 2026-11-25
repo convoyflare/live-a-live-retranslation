@@ -26,3 +26,5 @@
 ## Pilot 2 result: DELIVERED (2026-11-25, user screenshot of the title screen)
 - `~mods\zz_LALRetrans_P.pak` with no `.sig` + Steam launch option `-fileopenlog`: title menu shows `NEW GAME [PILOT]`.
   UI table confirmed on screen; the scenario table (present-day chapter lines) is not yet confirmed on screen.
+- Scenario table also confirmed on screen (Present Day opening lines; chapter select help line). Still untested: pak with no `.sig` and NO
+  `-fileopenlog` (test 1 had a mismatched `.sig`, so it does not isolate the flag).
