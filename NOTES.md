@@ -15,3 +15,10 @@
 - Nexus has 5 Live A Live mods; none is an English retranslation. Reported by authors, not tested by us:
   mod 5 (Ukrainian): pak signatures ARE checked; without UniversalSigBypasser an unsigned patch is silently ignored.
   mod 4 (Thai): replaces files and has the user delete the game's `.sig`. Mods 2 and 3 pages not opened.
+
+## Pilot 1 result: user reports no change (2026-11-25)
+- Pak itself is well formed: path hashes and path-hash-index SHA-1 check out by the same test that passes 223,507/223,507 on the game pak.
+- The game skips its pak signature check when started with `-fileopenlog`. Otherwise a pak with a missing or
+  mismatched `.sig` is ignored.
+  A copied `.sig` gives chunk hashes of another pak, so a mismatch is the likely cause (inferred, not traced).
+- Next test: remove our `.sig`, launch option `-fileopenlog`. No third-party DLL, no original file touched. Untested in game.
