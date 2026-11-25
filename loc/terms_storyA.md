@@ -40,6 +40,6 @@
 - 07Bakuma 157: 山 + 下/元 = the chief's surname; the pun is lost with literal passwords.
 - 07Bakuma 553: けっこん　おめでとり～ (wordplay on おめでとう / bird) -> Happy marriaaage!
 - 07Bakuma 454 三級品だぁ, 711-712 かあ～～つ / したらな (read as "katsu" and "see you").
-- 00Chusei 141: 気になる / 木になる pun -> "things that grow on you, the fruit that grows on that tree".
+- 00Chusei 140-141: 気になる / 木になる pun -> "takes root in your mind" / "Speaking of taking root, the fruit that grows on that tree..." (audit).
 - 04Seibu 203: サクセズ / サクセス pun flattened because the place is already "Success Town".
 - 03Kunfu 483-484: もも / 桃まん wordplay -> "Pea... It is a peach bun".

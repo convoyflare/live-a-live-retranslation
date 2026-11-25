@@ -8,3 +8,10 @@
 - Drop English-only tags (<sigh>, <chuckle>, ...). Keep <name=..>, <count>, <delay=..>. <cap> before <name=heroN> at sentence start.
 - Japanese line breaks (literal \n) become spaces unless the line is a title card, narration card or list.
 - Narration cards and title cards keep real line breaks.
+- 02Sf: Kato polite to crew, warm and simple to Cube; Kirk rough, brash; Huey mild, hesitant; Rachel plain feminine, informal; Darthe curt,
+  formal-military, scornful, softening at the end; Captain formal, his recorded lines repeat word for word; Decimus / OD-10 flat CAPITALS, full simple sentences.
+## Main characters of 04, 00, 01, 05 (audit)
+- 05 Masaru: plain, determined; てめえ only to Odie. Aja: coarse English swearing. Tula Han: cool, uncontracted. Iaukea: broken, "Me, I'm". Morgan: English catchphrases, "ichiban". Moribe: grave, old. Namkiat: vain, light, contracted. Odie: cold, contemptuous.
+- 04 Sundown: one to three words, "Kid" from others. Mad Dog: cocky, contracted. Sheriff: formal, uncontracted. Annie: blunt, contracted. Billy: boyish, contracted. O. Dio: rough, mock-polite. Mariachi: uncontracted broken Spanish-style, stretched when singing.
+- 00 Streibough: contracted, curt, then てめえ rough. Oersted, Alethea, King, Minister, Uranus, Hasshe: uncontracted. Townsfolk: plain polite.
+- 01 Pogo: cries only.
