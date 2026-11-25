@@ -7,13 +7,19 @@ A new English translation of LIVE A LIVE (HD-2D, Steam), made from the Japanese 
 [/list]
 Character names stay official in both. Puzzle passwords and answers match the official English.
 
-[b]Install[/b]
+[b]Install (Windows)[/b]
 [list=1]
-[*]Extract the zip into the game folder (the one with LIVEALIVE.exe).
-[*]Steam: right-click the game > Properties > General > Launch Options, and enter [b]-fileopenlog[/b] (without it, or a signature bypass, the game ignores the mod).
-[*]Set the text language to English.
+[*]Steam: right-click LIVE A LIVE > Manage > Browse local files.
+[*]Extract the zip into that folder (the one with LIVEALIVE.exe).
+[*]Steam: right-click LIVE A LIVE > Properties > General > Launch Options, and enter [b]-fileopenlog[/b]
+[*]Start the game from Steam and set the text language to English.
 [/list]
-[b]Uninstall:[/b] delete zz_LALRetrans_P.pak from LIVEALIVE\Content\Paks\~mods and clear the launch option.
+Without the launch option (or a signature bypass) the game ignores the mod and shows the normal English. If you already have launch options with %command%, put -fileopenlog after it.
+
+[b]Install (Steam Deck / Linux, Proton)[/b]
+Same steps, in Desktop Mode: extract into the game folder and set the same launch option. No DLL override is needed. Not tested on Deck or Proton.
+
+[b]Uninstall:[/b] delete zz_LALRetrans_P.pak from LIVEALIVE/Content/Paks/~mods and clear the launch option. Install only one version; to switch, overwrite the file.
 
 [b]Good to know[/b]
 [list]

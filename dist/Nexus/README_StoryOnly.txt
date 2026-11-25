@@ -6,14 +6,19 @@ Replaces only the story and dialogue with a new translation made from the Japane
 enemies, places, speaker names, tips and tutorials stay official, and the story uses the official names, so English
 guides and wikis match. For a full retranslation, use the main file instead. Install only one of the two.
 
-INSTALL
-1. Extract the zip into the game's install folder (the one containing LIVEALIVE.exe). It adds one file:
+INSTALL (WINDOWS)
+1. Steam: right-click LIVE A LIVE > Manage > Browse local files.
+2. Extract the zip into that folder (the one with LIVEALIVE.exe). It adds one file:
    LIVEALIVE/Content/Paks/~mods/zz_LALRetrans_P.pak
-2. In Steam, right-click LIVE A LIVE > Properties > General > Launch Options, and enter:
+3. Steam: right-click LIVE A LIVE > Properties > General > Launch Options, and enter:
    -fileopenlog
    This option of the game's own engine turns off the pak signature check. Without it, or a signature bypass, the game
-   ignores the mod. If you already use a signature bypass you should not need the option (not tested).
-3. Set the text language to English. Start the game from Steam.
+   ignores the mod and shows the normal English. If you already have launch options with %command%, put -fileopenlog
+   after it.
+4. Start the game from Steam and set the text language to English.
+
+INSTALL (STEAM DECK / LINUX, PROTON)
+Same steps, in Desktop Mode. No DLL override is needed. Not tested on Deck or Proton.
 
 UNINSTALL
 Delete zz_LALRetrans_P.pak and clear the launch option.
