@@ -33,3 +33,7 @@
 - 9,481 rows translated and reviewed against the Japanese; 311 developer-unused/no-slot rows not built. Zip verified: 31 tables, 62 files,
   10,697 strings, 0 wrong, 0 Japanese. 14 width flags left (small; vs official maxima). Not played in game. 8 SkillDescription rows
   (557-564) are //unused in Japanese but have official English; left official. Zip: dist/LAL_Faithful_Retranslation_1.0.zip (git-ignored).
+
+## Integration to-do
+- 02Sf xeno life-form -> alien life-form (4 rows) to match TipsDesc 2060.
+- Single decisions pending user: see loc/puns_*.md; あいぃ (01Genshi/08Last).
