@@ -2,11 +2,11 @@
 import re, shutil, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
-from lal_tl import EN, JA, ROOT, load_all
+from lal_tl import EN, JA, ROOT, final, load_all
 from lal_text import save, texts
 from lal_pak import Pak
 EXT = ROOT / "work/extract"; root = ROOT / "build/stage"; shutil.rmtree(root, ignore_errors=True)
-A = load_all()
+A = {t: final(t) for t in load_all()}
 for t, m in A.items(): save(EN[t], m, root / EN[t].relative_to(EXT))
 out = ROOT / "build/zz_LALRetrans_P.pak"
 subprocess.run([sys.executable, str(ROOT / "tools/lal_pakwrite.py"), str(out), str(root)], check=True)

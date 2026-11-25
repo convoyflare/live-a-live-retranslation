@@ -51,6 +51,15 @@ def add(part, table, tsv):
                 if kk in ITEM_EN: m[kk] = v
         else: m[k] = t
     f.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n"); print("added", n)
+def final(table):
+    """Translations as built: developer-unused rows follow the official file (blank stays blank, no //unused label)."""
+    J, E, out = texts(JA[table]), texts(EN[table]), {}
+    for k, v in load_all().get(table, {}).items():
+        if J.get(k, "").startswith("//unused"):
+            if not E.get(k, "").strip(): continue
+            if not E[k].startswith("//unused"): v = re.sub(r"^//unused\s*", "", v) or E[k]
+        out[k] = v
+    return out
 TAG = re.compile(r"<[^>]*>|\{[^}]*\}")
 SOFT = re.compile(r"</?i>|<nbsp>|<cap>")
 def norm(s): return re.sub(r"｛(\w+)｝", lambda m: f"<name={m[1]}>", s)
