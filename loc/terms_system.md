@@ -24,12 +24,19 @@ Speaker labels, ally, map names: see tables SpeakerName / AllyName / MapName (`t
 状態異常 -> status ailments | 反撃可能 -> Can counter | 反撃専用 -> Counter only | ∞使用可 -> Can be used endlessly
 Tarokichi (タロキチ) | Decimus (デシム) | たたかう Fight, パス Pass, ステイ Stay, 逃げる Flee | 行動ゲージ action gauge | 陣形 Formation | 技/スキル technique/skill
 ♂/♀ in enemy names -> Male/Female, and ♡ dropped (glyphs not used in any official English text)
-## Unsure
-- SpeakerName: ボイスハート -> Voice Heart; 御館/お館 -> Master; 小僧 -> Youngster; 無法松/伍長 labels.
-- SkillName: インケイジ (Encage), ソードビュー, ウェザンブレード (Wethan), デスクルス (Death Cross), バベルノンキック, キャンセラレイ (Cancel Ray),
-  ミックマスター (Mic Master), 素木作流射撃術 (Shiraki-Style), prehistoric sound-word skills (Dodegesuden, Zudogeradein, Baridoriii romanised).
-- SkillName: kung fu enemy skills (混戦退, 定研帥, 外門三不虎, 妖子砕肩...) read character by character; 一つ/二つ/三つ lines (Momotaro-zamurai parody).
-- EnemyName: ファルラルコス (Phallalcos), エントモパイラム, グラングラス, ポワッシー (Poissy), オディオモール (Odio Mole), 翔電 (Soaring Thunder), マンダイン, ピムリ.
-- EnemyName: student and merchant joke names keep the official reading (Ima Ikuzo...).
-- ItemName: デモンズクラウド, アクシアンソード, チャリオブーツ, モノな石 (Mono Stone), 守体草, １７ダイオード, フケイ (Fuxi, official).
-- SoundTitle: PSYCHOで夜露死苦!!, 忍音, 殺陣!
+## Renamed in review
+SpeakerName: Woman/Man of Couple -> Woman/Man in Couple (アベックの女/男)
+EnemyName: Phallalcos -> Phorusrhacos | Archosaura -> Archosaur | O. Dio -> Dio (ディオ only; Ｏ・ディオ stays O. Dio) | Cruseleader -> Crusaleader |
+ Guardsman -> Security Guard (ガードマン) | Soaring Thunder -> Soaring Lightning | Entomopilum -> Entomophylum
+SkillName: Baridoriii -> Baridorii | Force Shot -> Fourth Shot | Fire Fireflies -> Flame Fireflies | Thrust -> Punch (Earthen Heart 突き only) |
+ Demon Meat Bun -> Meat Bun (おにくまん = お肉まん) | Body Blow -> Tackle | Wethan Blade -> Wizen Blade | Cancel Ray -> Canceler Ray | Mic Master -> MIC Master
+ItemName: Chario Boots -> Chariot Boots | Master's Poster -> Barkeep's Poster | Chinese Wok -> Wok | Hero's shield -> hero's shield (running text)
+ Grammar only: bunch of healing grass, bottle of Potion No. 9, piece of the Director's knitting
+None of the old names occurs in the story tables (searched storyA, storyB, scenario).
+## Settled in review (was Unsure)
+Kept: Voice Heart; 御館/お館 Master (matches 07Bakuma); Youngster; Lawless; Corporal. Encage, Sword View, Death Cross, Shiraki-Style; sound-word skills romanised.
+ Kung fu enemy skills and the One/Two/Three lines; Poissy, Odio Mole (facial mole, beside Eye and Mouth), Grangrass, Mandine, Pymli; joke names.
+ Demon's Cloud, Axian Sword, Mono Stone (monolith pun: mono + stone), Body-Guarding Grass, 17 Diode, Fuxi (鳧徯, bird of the Shan Hai Jing).
+ Pleased to Meet You, Psycho!!, Hidden Sound, Sword Fight!
+## Still doubtful (best guess)
+ウェザンブレード Wizen Blade, バベルノンキック Babelnon Kick, ミックマスター MIC Master, ポワッシー Poissy, ノルミック Gnomic.
