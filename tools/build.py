@@ -7,6 +7,21 @@ from lal_text import save, texts
 from lal_pak import Pak
 EXT = ROOT / "work/extract"; root = ROOT / "build/stage"; shutil.rmtree(root, ignore_errors=True)
 A = {t: final(t) for t in load_all()}
+# Puzzle answers the player types or picks must equal the official English (punctuation aside); abort otherwise.
+LOCK = {"02Sf": ["_0080_220_0002", "_0650_090_0017", "_0540_000_0007", "_0190_040_0011", "_0340_050_0001"],
+        "07Bakuma": [f"_0060_{s}" for s in ("100_0003", "100_0004", "130_0003", "130_0004", "170_0005", "170_0006")] +
+                    [f"_0070_{s}" for s in ("490_0003", "490_0004", "580_0003", "580_0004", "850_0003", "850_0004")],
+        "06Mirai": ["_0450_000_0004"]}
+CLUE = {"02Sf": {"Warp Speed": 2, "Roundy": 2}}
+for t, ends in LOCK.items():
+    E = texts(EN[t]); hit = [k for k in E if any(k.endswith(e) for e in ends)]
+    assert len(hit) == len(ends), (t, hit)
+    for k in hit:
+        x, y = (re.sub(r"[^A-Za-z0-9 ]", "", v) for v in (E[k], A[t][k]))
+        assert x == y, f"LOCKED ANSWER CHANGED {k}: {E[k]!r} vs {A[t][k]!r}"
+for t, c in CLUE.items():
+    for w, n in c.items(): assert sum(w in v for v in A[t].values()) > n, f"clue for {w} missing"
+print("puzzle locks ok")
 for t, m in A.items(): save(EN[t], m, root / EN[t].relative_to(EXT))
 out = ROOT / "build/zz_LALRetrans_P.pak"
 subprocess.run([sys.executable, str(ROOT / "tools/lal_pakwrite.py"), str(out), str(root)], check=True)
