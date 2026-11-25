@@ -52,3 +52,4 @@
 - `MAIN_02_0340_050` passes row 0340_050_0001 to the password input: that text row is the accepted answer.
 - Jokes checked against livealive.client.jp/neta (all 9 chapter pages, fan-documented origins, some marked as guesses): ~300 items, ~255 right.
   Wrong ones fixed (07 454 monk, 04 207-208, Boyce Hart, Whirl Dark, Helios Haunt). Kept official: Euraokos (Square reversed), Wan Tan Na Bei.
+- Full build installed in ~mods 2026-11-25 (hash match, replaces the pilot). In-game load not yet confirmed.
