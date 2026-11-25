@@ -46,7 +46,7 @@ def add(part, table, tsv):
     f.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n"); print("added", n)
 TAG = re.compile(r"<[^>]*>|\{[^}]*\}")
 SOFT = re.compile(r"</?i>|<nbsp>|<cap>")
-def norm(s): return re.sub(r"｛(\w+)｝", r"<name=>", s)
+def norm(s): return re.sub(r"｛(\w+)｝", lambda m: f"<name={m[1]}>", s)
 def tags(s): return sorted(x.lower() for x in TAG.findall(SOFT.sub("", norm(s))))
 def check():
     bad = done = total = 0
