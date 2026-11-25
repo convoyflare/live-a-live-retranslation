@@ -42,3 +42,11 @@
 - Second read of every table against the Japanese, English-only cold reads (twice for every story chapter), walkthrough check of puzzles.
 - Last cold reads: 0 misleading lines; remaining confusing ones fixed or listed in loc/puns_*.md. build.py locks puzzle answers.
 - Width: only 1 row exceeds the widest of 5 European languages for its class (01Genshi cry). Full build not yet run in game.
+
+## Puzzles confirmed from the game's own scripts (2026-11-25)
+- Rocks: `ScriptData/08Last/MAIN_08_2030_*` pair each of 29 rock scripts with one SKILL_ID and three hint rows (Yun/Lei/Hong). Our hints match:
+  148 Whirling Fang Peaks Fist (0000), 146 Old Fox's Dance (0001), 145 Chipmunk Kick (0002), 144 Mountain Monkey Fist (0003),
+  143 Lion's Hand (0004), 142 Hundred-Mile Step Kick (0005), 141 Dragon-Tiger Twin Breaker (0006).
+- Airlock: `MAIN_02_0080_300` switch 1 toggles door_02 (AirlockSlide, inner), switch 2 door_01 (SpaceSlide, outer), with a Label_Wind death branch;
+  labels read, jump offsets not decoded. Guide: 1 then 2 = game over. No line of ours states an order.
+- `MAIN_02_0340_050` passes row 0340_050_0001 to the password input: that text row is the accepted answer.
