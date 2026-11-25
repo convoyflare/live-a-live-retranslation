@@ -20,7 +20,8 @@ Delete zz_LALRetrans_P.pak and clear the launch option.
 
 NOTES
 - The spoken English follows the official script, so it will often differ from this text. Japanese voices fit better.
-- Text inside images and videos, staff credits, and a few English-only labels with no Japanese counterpart are unchanged.
+- Text inside images and videos, staff credits, and a few lines with no Japanese counterpart (including
+  8 skill descriptions) are unchanged.
 - The translation, review and checks were done by AI (Claude) working from the Japanese. It has not been played
   through from start to finish. Some puns do not carry over.
 - Text widths were checked against the official English using one of the game's fonts, not on every screen.

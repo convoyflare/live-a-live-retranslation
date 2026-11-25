@@ -59,6 +59,7 @@ def final(table):
         if J.get(k, "").startswith("//unused"):
             if not E.get(k, "").strip(): continue
             if not E[k].startswith("//unused"): v = re.sub(r"^//unused\s*", "", v) or E[k]
+        if not E[k].startswith(chr(10)): v = v.lstrip(chr(10))  # Japanese vertical padding the English file does not use
         out[k] = v
     return out
 TAG = re.compile(r"<[^>]*>|\{[^}]*\}")

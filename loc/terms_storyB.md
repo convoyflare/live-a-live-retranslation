@@ -20,15 +20,12 @@
 あいぃ～ -> Aiiiii (as 01) | ウホ！ / ブルブル！ -> Uho! / Brrr! | ッチ -> ", cha" (as 03) | 仲間に加わった -> joined you | 別れる -> part
 AFTER ALL / EVERYTHING WAS BLOWN AWAY / NEVER END / SAD END cards: English in the Japanese, kept.
 Lucretius the carp (Kansai dialect): coarse, casual, contracted, no dialect spelling.
-## Unsure
-- 02Sf コロ: "Koro" (dog-like name from "round"); official Roundy. Used in 26, 1112, 1131, 1222.
-- 02Sf 29-30 それじゃ丸いけど… いっその事逆に…; 1124-1125/415 親/子 antenna; 498 電波望遠波 read as radio telescopes (デンパボウエンハ).
-- 02Sf 580 the password riddle: literal wording kept; 579 WATCHWORD vs PASSWORD.
-- 06Mirai 52 (trend-word gibberish), 60 (masked word -> Fuu**uuu!), 141-143 and 907-908 (mock sutra, romanised).
-- 06Mirai 615 シンデルマン pun (dead / Livingstill) -> "Though I am alive, I am Livingstill".
-- 06Mirai 790, 793 drugged nonsense syllables romanised; 648 ブリキダイオウさん -> "Mr. Steeltitan".
-- 08Last 566-567 あ… / 愛…か… (echo of あいぃ, "love") -> "Ai... / Love... is it..."
-- 08Last 227 ワタ…ナ… -> Wa... ta... na... (Watt Nabe / Watanabe running joke).
-- 08Last 312 ジャギィ～ -> "jaggyyy" (enemy Jaggy).
-- 08Last 544 stage-direction text spoken by Odio, translated literally. 473-474 バカな… / ヤツだぜ… read as "What a stupid... guy..."
-- 08Last 284 『イス』 -> "CHAIRS".
+## Settled in review (was Unsure)
+02Sf コロ -> Roundy (official name, user decision) | 軌道コースト（の） = 軌道コースと -> ORBITAL COURSE | デンパボウエンハ (電波望遠波) -> RADIO-TELESCOPE WAVES
+02Sf kept: 30; main antenna / sub-antenna; 580 literal memo; WATCHWORD (合言葉) beside PASSWORD (パスワード).
+06Mirai kept: 52 trend words, 60 masked word, sutra and drugged syllables romanised, Livingstill line, Mr. Steeltitan (characters take ブリキダイオウ for a person's name).
+08Last kept: "Ai... / Love... is it...", Wa... ta... na..., jaggyyy, "CHAIRS" (the chairs in the dungeon), 473-474, 544 (the Japanese shows the stage direction).
+08Last クッ… -> Kuh... (as 03, 07) | ウキ -> Uki | 流石でござる… -> Impressive indeed...
+## Still doubtful (best guess)
+- 02Sf 498 電波望遠波 is not a real term. 08Last 544: official shows a cry instead of the stage direction.
+- 06Mirai 374: "the <s-name=item>!" (tag fixed by the official row) beside "<art-s-name=item>!" elsewhere.
