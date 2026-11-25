@@ -10,9 +10,9 @@
 ## 06Mirai
 陸軍総帥 -> Supreme Commander of the Army | 機動隊 / 機動部隊 -> riot police / riot squad | 液体人間 -> Liquid Human | 流体アンドロイド -> Fluid Android
 物質転送装置 -> Matter Transporter | 念力 -> telekinesis | 超能力 -> psychic powers | 精神力 -> mental power | 古道具屋 -> junk shop / dealer
-御隠呼様 -> Lord Inko | 御出居様 -> Lord Odeo | 日暮里 -> Nippori | タロキチ -> Tarokichi | アカミミガメ -> red-eared slider | ヘソクリ -> secret savings
+御隠呼様 -> Lord Inko | 御出居様 -> Lord Odeo | 日暮里 -> Nippori | タロキチ -> Tarokichi | アカミミガメ -> red-eared turtle | ヘソクリ -> secret savings
 ニイちゃん -> big bro | 松アニキ -> big bro Matsu | 昭和の男 -> man of the Showa era | ド根性 -> Sheer guts
-でける (Unryu) -> ", keru" | けるるー -> Keruruuu | 無理を通してみせるッ！！ -> will show you I can force the impossible through!!
+でける (Unryu) -> ", keru" | けるるー -> Keruruuu | 無理を通してみせるッ！！ -> will push right through the impossible!!
 こ、これは… ｛item｝じゃねーか！ -> Th-this is... <cap><art-s-name=item>! | ゴメンだね -> No way | 男無法松 -> the man Lawless
 ## 08Last
 来たれよ… -> Come... | 誘おう… -> I invite you... | 志 -> will | 最強の座 -> the seat of the strongest | 敗者 / 勝者 -> the defeated / the victors
@@ -23,7 +23,7 @@ Lucretius the carp (Kansai dialect): coarse, casual, contracted, no dialect spel
 ## Settled in review (was Unsure)
 02Sf コロ -> Roundy (official name, user decision) | 軌道コースト（の） = 軌道コースと -> ORBITAL COURSE | デンパボウエンハ (電波望遠波) -> LONG-RANGE RADIO WAVES
 02Sf kept: 30; main antenna / sub-antenna; 580 memo points to the foot of the bed (Memory Card); PASSPHRASE (合言葉) beside PASSWORD (パスワード).
-06Mirai kept: 52 trend words, 60 masked word, sutra and drugged syllables romanised, Livingstill line, Mr. Steeltitan (characters take ブリキダイオウ for a person's name).
+06Mirai: 52, 60, sutra, drugged syllables, Livingstill, Mr. Steel Titan settled in the audit (puns_06Mirai.md).
 08Last kept: "Ai... / Love... is it...", Wa... ta... na..., jaggyyy, "CHAIRS" (the chairs in the dungeon), 473-474, 544 (the Japanese shows the stage direction).
 08Last クッ… -> Kuh... (as 03, 07) | ウキ -> Uki | 流石でござる… -> Impressive indeed...
 ## Still doubtful (best guess)

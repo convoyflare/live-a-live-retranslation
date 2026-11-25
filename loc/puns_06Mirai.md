@@ -1,0 +1,29 @@
+# Puns, wordplay, references: 06Mirai
+row | Japanese | joke | current English | verdict | proposed
+52 | ベイブリッジでイタメシのワイハでジュリアナ | string of bubble-era trend words (ワイハ = Hawaii reversed) | was "Italian food by the Bay Bridge, and Hawaii, and Juliana's, you know!" | was CONFUSING, APPLIED (c) | Italian food by the Bay Bridge, a trip to Hawaii, then dancing at Juliana's, baby!
+60 | ファ～××～ッ！ | masked swear word | was "Fuu**uuu!" | was CONFUSING, APPLIED | F**k...!
+90-96, 772-775 | song / 古の力を持ちて飛びたたん | Matsu chants archaic song-style words, drugged | Ancient... / power... in hand...! / I shall take flight!! | works (775 was an imperative, fixed) | keep
+140-143, 906-908 | けるけるぴーちゃん | mock sutra in parakeet talk (Pii-chan = stock pet-bird name, like Polly) | was "Keru keru Pii-chan ... Dorenpu-chan" | was CONFUSING, APPLIED (a) | Keru-keru, Polly-wolly, keruruuu-wolly / dorempu-wolly, keru-keruuu...
+621-624, 910, 914 | でける | Unryu's bird-call verb ending | ", keru" | works (echoes his chant) | keep
+145, 613, 623, 926 | 御隠呼様 | Inko = parakeet, written as a holy name; 613 also おインコ様 | Lord Inko | plain, pun lost; the bird in the temple is labelled Parrot | keep (Inko is the approved name)
+509, 711, 623 | 御出居様 | Odeo = Odio | Lord Odeo | works (official) | keep
+147-158 | マタンゴ | mushroom of the 1963 Toho film | Matangooo! | works with 156 (mushrooms) | keep
+183-224, 701 | ミサワ / ムトー | real wrestlers Misawa, Muto | 183/210/224 "Eeek" read as fear, APPLIED "Eeee" | works | keep
+200 | 顔面にペイント | Muto becomes the painted Great Muta | was "There's paint on Muto's face!!" | was unclear, APPLIED | There's face paint all over Muto!!
+203-204 | ナットウエキス / ミトひきわり | slimy natto shampoo; Mito is the natto town | was natto extract / Mito Hikiwari Shampoo | was CONFUSING, APPLIED | natto bean extract / Mito Crushed Natto Shampoo
+230, 611 | 無法松 / マツイ | Lawless Matsu (film "Muhomatsu") hides the surname Matsui | was Mr. Lawless / so Lawless was you | was CONFUSING (no link between Lawless, Matsu and Matsui), APPLIED | Mr. Lawless Matsu / so Lawless Matsu was you... Matsui...
+180, 558 | ケンイチさん | Taeko uses Matsu's first name; 558 gives it in full | Kenichi / Kenichi Matsui | works | keep
+255, 270, 289 | タロイモ | Tarokichi misremembered as the taro root | Taroimo | plain (289 says it is a mistake; vegetable joke lost; official name) | keep
+292 | カンラカラカラ | old storybook laugh | was Kan-ra kara-kara... | was CONFUSING, APPLIED | Wah hah hah hah...
+408 | な～む～ | Buddhist prayer opening | was Naaamuuu... | was CONFUSING, APPLIED (a) | All haaail...
+578-580, 633 | Ｗ１ | Watanabe's father, the series' unlucky Watanabe | NUMBER-W1 / KOZO WATANABE | works | keep
+581, 583-584 | なんだチミは / なんだな、コレが | comic-TV catchphrases (581 Ken Shimura) | was "W-what do you want, you!?" / "it is... / I am..." | 583-584 was CONFUSING, APPLIED (b) | Wh-who might you be, eh!? / you see...
+612 | ウシャシャ | cackle | was Usha sha | was CONFUSING, APPLIED | Hyah hah hah
+614-615 | シンデルマン | "shinderu man" = dead man, though alive | was "Though I am alive, I am Livingstill..." | was CONFUSING, APPLIED (a) | And as my name says, I am living still...
+648 | ブリキダイオウさん | taken for a person's name | was Mr. Steeltitan | was CONFUSING, APPLIED | This Mr. Steel Titan...
+688 | 昭和の男 | man of the Showa era (1926-89) = old-school tough man | a man of the Showa era | plain, readable as an old era | keep
+690, 883, 08Last 550 | 無理を通す | answers 686/688 "impossible" | was "force the impossible through!!" | was clumsy, APPLIED | push right through the impossible!!
+787-788 | ウ… / ウソつき | shouted as she leaves him | L... / Liaaar!! | works | keep
+790, 793 | ろれろホゲェ / ポゲラルゴォ | drugged babble | was Lolele hogeh! / Pogehlalgooo!! | was CONFUSING, APPLIED | Blelele bwaaargh! / Pogerurr-gohhh!!
+861-864 | 口出しすんじゃ / ね… / え… | dying, the sentence breaks up | was stick her... / nose... | was CONFUSING (unfinished idiom; 861 read as revenge), APPLIED | When a man's settling what he owes... / A woman shouldn't... / butt... / in...
+974, 977 | 風呂に入ってサッパリって | says the pleasant thing, then catches himself | was "... and... I messed up the teleport" | was CONFUSING, APPLIED | Wait, I messed up the teleport...

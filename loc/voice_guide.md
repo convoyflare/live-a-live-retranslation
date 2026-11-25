@@ -15,3 +15,4 @@
 - 04 Sundown: one to three words, "Kid" from others. Mad Dog: cocky, contracted. Sheriff: formal, uncontracted. Annie: blunt, contracted. Billy: boyish, contracted. O. Dio: rough, mock-polite. Mariachi: uncontracted broken Spanish-style, stretched when singing.
 - 00 Streibough: contracted, curt, then てめえ rough. Oersted, Alethea, King, Minister, Uranus, Hasshe: uncontracted. Townsfolk: plain polite.
 - 01 Pogo: cries only.
+- 06 Akira: rough, curt, contracted. Matsu: gruff, short, trailing off. Tobei: cheerful old scholar, full sentences. Taeko: brisk, big-sisterly. Kaori: gentle, plain. Kids: contracted. Director: mild, grandmotherly. Livingstill: polite, smug, uncontracted. Unryu: solemn, ", keru". Yamazaki: military, scornful. W-1 / Taroimo: CAPITALS.
