@@ -1,37 +1,28 @@
-A new English translation of LIVE A LIVE (HD-2D, Steam), made from the game's Japanese script.
+A new English translation of LIVE A LIVE (HD-2D, Steam), made from the Japanese script. It aims to say what the Japanese says, without added slang, dialect or rewrites.
 
-[b]What it changes[/b]
+[b]Pick one file[/b]
 [list]
-[*]Story, menus, skills, items, enemies, places, tutorials and tips (about 9,100 lines)
-[*]Follows the meaning and tone of the Japanese
-[*]Personal names keep the official English; descriptive names are literal
-[*]Puzzle passwords and answers match the official English
+[*][b]Main:[/b] everything is retranslated: story, menus, skills, items, enemies, places, tips and tutorials. Names often differ from English guides.
+[*][b]Story Only:[/b] only story and dialogue are retranslated. Everything else stays official, and the story uses the official names, so guides match.
 [/list]
-
-[b]Two versions (install only one)[/b]
-[list]
-[*][b]Main file:[/b] the full retranslation. Skills, items, enemies and places also follow the Japanese, so they differ from English guides.
-[*][b]Story Only:[/b] only story and dialogue are retranslated. Menus, skills, items, enemies, places, tips and tutorials stay official and the story uses the official names, so English guides match.
-[/list]
+Character names stay official in both. Puzzle passwords and answers match the official English.
 
 [b]Install[/b]
 [list=1]
 [*]Extract the zip into the game folder (the one with LIVEALIVE.exe).
-[*]In Steam: right-click the game > Properties > General > Launch Options, and enter [b]-fileopenlog[/b]
-[*]Set the text language to English and start the game from Steam.
+[*]Steam: right-click the game > Properties > General > Launch Options, and enter [b]-fileopenlog[/b] (without it, or a signature bypass, the game ignores the mod).
+[*]Set the text language to English.
 [/list]
-The launch option is part of the game's engine and turns off its pak signature check; without it, or a signature bypass, the mod is ignored.
+[b]Uninstall:[/b] delete zz_LALRetrans_P.pak from LIVEALIVE\Content\Paks\~mods and clear the launch option.
 
-[b]Uninstall[/b]
-Delete zz_LALRetrans_P.pak and clear the launch option.
-
-[b]Limits[/b]
+[b]Good to know[/b]
 [list]
-[*]English voices follow the official script and will often differ from the text. Japanese voices fit better.
-[*]Text in images and videos, staff credits and a few lines with no Japanese counterpart are unchanged.
-[*]Not played through from start to finish. Text widths were checked by measurement, not on every screen.
-[*]One version; no further support planned.
+[*]The English voices won't match the text. Japanese voices fit better.
+[*]Text in images and videos and the staff credits are unchanged.
+[*]Translated and checked with AI (Claude). Not played through from start to finish.
+[*]Finished: no updates or support.
 [/list]
 
-[b]AI disclosure[/b]
-Translated and checked with AI (Claude) from the Japanese text.
+[b]Permissions:[/b] do whatever you like with it. No need to ask or credit.
+
+[b]Credits:[/b] LIVE A LIVE belongs to Square Enix and its licensors; no original game files are included. Japanese joke and reference notes: livealive.client.jp. Puzzle checks: RPG Site, Samurai Gamers, Gamer Journalist.

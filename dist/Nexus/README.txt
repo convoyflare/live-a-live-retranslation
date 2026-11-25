@@ -27,3 +27,9 @@ NOTES
   English, so existing guides still work for them. Skill, item and some place names differ from English guides.
 - Text widths were checked against the official English using one of the game's fonts, not on every screen.
 - No original game files are included or changed.
+- Finished: no updates or support.
+
+PERMISSIONS AND CREDITS
+Do whatever you like with this mod. No need to ask or credit.
+LIVE A LIVE belongs to Square Enix and its licensors. Japanese joke and reference notes: livealive.client.jp.
+Puzzle checks: RPG Site, Samurai Gamers, Gamer Journalist.
