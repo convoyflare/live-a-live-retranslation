@@ -5,8 +5,13 @@ sys.path.insert(0, str(Path(__file__).parent))
 from lal_tl import EN, JA, ROOT, final, load_all
 from lal_text import save, texts
 from lal_pak import Pak
-EXT = ROOT / "work/extract"; root = ROOT / "build/stage"; shutil.rmtree(root, ignore_errors=True)
+EXT = ROOT / "work/extract"; root = ROOT / f"build/stage{'_v' if '--official-terms' in sys.argv else ''}"; shutil.rmtree(root, ignore_errors=True)
 A = {t: final(t) for t in load_all()}
+VARIANT = "--official-terms" in sys.argv
+if VARIANT:
+    from variant_official_terms import overlay
+    for t, m in overlay().items(): A[t] = {**A[t], **m}
+TAG_OUT = "_OfficialTerms" if VARIANT else ""
 # Puzzle answers the player types or picks must equal the official English (punctuation aside); abort otherwise.
 LOCK = {"02Sf": ["_0080_220_0002", "_0650_090_0017", "_0540_000_0007", "_0190_040_0011", "_0340_050_0001"],
         "07Bakuma": [f"_0060_{s}" for s in ("100_0003", "100_0004", "130_0003", "130_0004", "170_0005", "170_0006")] +
@@ -23,9 +28,9 @@ for t, c in CLUE.items():
     for w, n in c.items(): assert sum(w in v for v in A[t].values()) > n, f"clue for {w} missing"
 print("puzzle locks ok")
 for t, m in A.items(): save(EN[t], m, root / EN[t].relative_to(EXT))
-out = ROOT / "build/zz_LALRetrans_P.pak"
+out = ROOT / ("build/official_terms/zz_LALRetrans_P.pak" if VARIANT else "build/zz_LALRetrans_P.pak"); out.parent.mkdir(exist_ok=True)
 subprocess.run([sys.executable, str(ROOT / "tools/lal_pakwrite.py"), str(out), str(root)], check=True)
-tmp = ROOT / "build/verify"; shutil.rmtree(tmp, ignore_errors=True); pak = Pak(str(out)); wrong = jp = n = 0
+tmp = ROOT / f"build/verify{TAG_OUT}"; shutil.rmtree(tmp, ignore_errors=True); pak = Pak(str(out)); wrong = jp = n = 0
 for f in pak.files:
     (tmp / f).parent.mkdir(parents=True, exist_ok=True); (tmp / f).write_bytes(pak.read(f))
 for t, m in A.items():

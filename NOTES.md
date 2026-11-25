@@ -54,3 +54,7 @@
   Wrong ones fixed (07 454 monk, 04 207-208, Boyce Hart, Whirl Dark, Helios Haunt). Kept official: Euraokos (Square reversed), Wan Tan Na Bei.
 - Full build installed in ~mods 2026-11-25 (hash match, replaces the pilot). In-game load not yet confirmed.
 - 2026-11-25: full build confirmed loading in game by user screenshots (three skill lists: new names, all inside their rows). Nothing else checked on screen.
+
+## Optional variant (2026-11-25)
+- tools/variant_official_terms.py + build.py --official-terms: official skill and item names (1,806/1,806), references swapped, rock hints adapted
+  (tiger and dragon, wise fox). Zip _OfficialTerms, 0 wrong. Not run in game. Main build: Pogo sound names made readable.

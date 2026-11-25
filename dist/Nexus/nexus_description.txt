@@ -5,8 +5,13 @@ A new English translation of LIVE A LIVE (HD-2D, Steam), made from the game's Ja
 [*]Story, menus, skills, items, enemies, places, tutorials and tips (about 9,100 lines)
 [*]Follows the meaning and tone of the Japanese
 [*]Personal names keep the official English; descriptive names are literal
-[*]Skills and items follow the Japanese names, so they differ from English guides
 [*]Puzzle passwords and answers match the official English
+[/list]
+
+[b]Two versions (install only one)[/b]
+[list]
+[*][b]Main file:[/b] skill and item names follow the Japanese.
+[*][b]Official Terms file:[/b] the same retranslation, but skill and item names stay official, so they match English guides.
 [/list]
 
 [b]Install[/b]
