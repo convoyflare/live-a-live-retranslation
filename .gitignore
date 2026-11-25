@@ -1,0 +1,18 @@
+# Allow-list: ignore everything, then name only our own work.
+# Never commit game files, Japanese dumps, extracted assets, keys, tools/binaries or build output.
+/*
+!/.gitignore
+!/NOTES.md
+!/tools/
+/tools/*
+!/tools/*.py
+!/loc/
+/loc/*
+!/loc/*.md
+!/loc/translations*.json
+!/dist/
+/dist/*
+!/dist/Nexus/
+/dist/Nexus/*
+!/dist/Nexus/*.txt
+!/dist/Nexus/README*
