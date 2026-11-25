@@ -55,6 +55,7 @@ def final(table):
     """Translations as built: developer-unused rows follow the official file (blank stays blank, no //unused label)."""
     J, E, out = texts(JA[table]), texts(EN[table]), {}
     for k, v in load_all().get(table, {}).items():
+        if k not in E: continue  # no slot in the English asset
         if J.get(k, "").startswith("//unused"):
             if not E.get(k, "").strip(): continue
             if not E[k].startswith("//unused"): v = re.sub(r"^//unused\s*", "", v) or E[k]
