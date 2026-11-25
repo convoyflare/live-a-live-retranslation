@@ -50,3 +50,5 @@
 - Airlock: `MAIN_02_0080_300` switch 1 toggles door_02 (AirlockSlide, inner), switch 2 door_01 (SpaceSlide, outer), with a Label_Wind death branch;
   labels read, jump offsets not decoded. Guide: 1 then 2 = game over. No line of ours states an order.
 - `MAIN_02_0340_050` passes row 0340_050_0001 to the password input: that text row is the accepted answer.
+- Jokes checked against livealive.client.jp/neta (all 9 chapter pages, fan-documented origins, some marked as guesses): ~300 items, ~255 right.
+  Wrong ones fixed (07 454 monk, 04 207-208, Boyce Hart, Whirl Dark, Helios Haunt). Kept official: Euraokos (Square reversed), Wan Tan Na Bei.
