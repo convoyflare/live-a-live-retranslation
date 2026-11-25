@@ -10,7 +10,7 @@
 - Ryoma (囚われの男, Tosa dialect): casual, warm, contracted, no dialect spelling. Gennai: "My, my, my, my", stretched vowels where the Japanese has ～ English.
 - Goemon (であ～る): one stretched vowel per sentence. Amakusa: polite, cold. Yodogimi (わらわ): formal.
 - Earthen Heart Shifu (わし): kindly, formal, uncontracted, "Ho ho ho". Lei: rough, contracted, calls him "geezer" (ジジイ; じいさん "old man"); "Master" only at his death.
-- Yun: polite, contracted, "Master" (お師匠様). Hong: short simple sentences, contracted, "Master" (お師匠さん); フシュ "Fshh"; ッチ is not rendered.
+- Yun: polite, contracted, "Master" (お師匠様). Hong: short simple sentences, contracted, "Master" (お師匠さん); フシュ "Fshh"; ッチ -> ", cha" at the end of that sentence (ッチ～ -> ", chaaa"), every time.
 - Ou Di Wan Lee: formal, cold.
 - Others address 老師様 as "Shifu". ｛hero03｝拳 -> <name=hero03>; ｛hero03｝拳老師 -> <name=hero03> Shifu. 心 heart, 伝承者 successor.
 ## Echoed and recurring lines
@@ -38,7 +38,7 @@
 第７騎兵隊 -> 7th Cavalry | 日の本 -> Japan | 体力 / 速度 / 力 (training) -> stamina / speed / power
 ## Unsure
 - 07Bakuma 157: 山 + 下/元 = the chief's surname; the pun is lost with literal passwords.
-- 07Bakuma 553: けっこん　おめでとり～ (wordplay on おめでとう / bird) -> Happy marriaaage.
+- 07Bakuma 553: けっこん　おめでとり～ (wordplay on おめでとう / bird) -> Happy marriaaage!
 - 07Bakuma 454 三級品だぁ, 711-712 かあ～～つ / したらな (read as "katsu" and "see you").
 - 00Chusei 141: 気になる / 木になる pun -> "things that grow on you, the fruit that grows on that tree".
 - 04Seibu 203: サクセズ / サクセス pun flattened because the place is already "Success Town".
