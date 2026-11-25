@@ -53,3 +53,4 @@
 - Jokes checked against livealive.client.jp/neta (all 9 chapter pages, fan-documented origins, some marked as guesses): ~300 items, ~255 right.
   Wrong ones fixed (07 454 monk, 04 207-208, Boyce Hart, Whirl Dark, Helios Haunt). Kept official: Euraokos (Square reversed), Wan Tan Na Bei.
 - Full build installed in ~mods 2026-11-25 (hash match, replaces the pilot). In-game load not yet confirmed.
+- 2026-11-25: full build confirmed loading in game by user screenshots (three skill lists: new names, all inside their rows). Nothing else checked on screen.
