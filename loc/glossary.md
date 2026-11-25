@@ -1,11 +1,11 @@
-# Glossary (draft, awaiting approval)
+# Glossary (approved)
 Policy: proper names of characters and places keep the official English; everything else is translated from the Japanese.
 ## Proper names: official
 Oersted, Streibough, Alethea, Uranus, Hasshe, Lucrece, Pogo, Gori, Beru, Zaki, Cube, Kato, Rachel, Kirk, Huey, Darthe, Lei (Kugo),
 Hong (Hakka), Yun (Jou), Ou Di Wan Lee, Sun Tzu Wang, Sundown, Mad Dog, O. Dio, Annie, Billy, Masaru Takahara, Odie O'Bright, Tula Han,
 Jackie Iaukea, Max Morgan, Seishi Moribe, Namkiat, The Great Aja, Akira, Lawless, Taroimo, Doc Tobei, Unryu, Kaori, Oboromaru, Ode Iou,
 Hayate, Amakusa Shiro, Yodogimi, Captain Square, Steel Titan, Earthen Heart, Indomitable Fist. Full list = SpeakerName/AllyName tables.
-## Open question: names that are really descriptions
+## Names that are really descriptions: use the LITERAL column (user decision), and treat similar cases the same way
 | Japanese | Official | Literal |
 |---|---|---|
 | 魔王 | Lord of Dark | Demon King |

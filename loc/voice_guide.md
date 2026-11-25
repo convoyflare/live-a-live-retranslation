@@ -1,4 +1,4 @@
-# Voice guide (draft, awaiting approval)
+# Voice guide (approved)
 - Same meaning, tone and order as the Japanese. Nothing added, merged or dropped; silent …… stays "......".
 - Speech style by grammar, formality and word choice; no phonetic spelling ("yer", "'cause"), no slang the Japanese lacks.
 - Profanity only where the Japanese has it, at the same strength. Katakana-English that is really spoken (Ichiban, Shit) stays.

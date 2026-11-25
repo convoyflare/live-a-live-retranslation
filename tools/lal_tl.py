@@ -21,6 +21,7 @@ def tables(lang):
         out[stem(p)] = p
     return out
 JA, EN = tables("ja-JP"), tables("en-US")
+ITEM_EN = texts(EN["ItemName"])
 def speakers():
     t = texts(JA["SpeakerName"]); e = texts(EN["SpeakerName"]); return t, e
 def load_all():
@@ -42,7 +43,13 @@ def add(part, table, tsv):
     R = rows(table); m = data.setdefault(table, {}); n = 0
     for line in Path(tsv).read_text(encoding="utf-8").splitlines():
         if not line.strip(): continue
-        i, t = line.split("\t", 1); m[R[int(i)][0]] = t.replace("⏎", "\n"); n += 1
+        i, t = line.split("\t", 1); k = R[int(i)][0]; t = t.replace("⏎", "\n"); n += 1
+        if table == "ItemName":
+            d, sg, pl, art = [x.strip() for x in t.split("|")]
+            for form, v in (("Default", d), ("Titlecase", d), ("Singular", sg), ("Plural", pl), ("Art_s", art)):
+                kk = k[:-len("Default")] + form
+                if kk in ITEM_EN: m[kk] = v
+        else: m[k] = t
     f.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n"); print("added", n)
 TAG = re.compile(r"<[^>]*>|\{[^}]*\}")
 SOFT = re.compile(r"</?i>|<nbsp>|<cap>")
@@ -53,13 +60,13 @@ def check():
     for t, m in load_all().items():
         J, E = texts(JA[t]), texts(EN[t])
         for k, v in m.items():
-            a, b = tags(J[k]), tags(v)
+            a, b = tags(J.get(k, E.get(k, ""))), tags(v)
             if a != b and b != tags(E.get(k, "")): bad += 1; print("TAGS", t, k, a, b)
             if re.search(r"[぀-ヿ一-鿿]", v): bad += 1; print("JAPANESE", t, k)
             if not v.strip(): bad += 1; print("EMPTY", t, k)
     A = load_all()
     for t in JA:
-        n = len(rows(t)); g = len(A.get(t, {})); total += n; done += g
+        n = len(rows(t)); g = sum(k in A.get(t, {}) for k, _ in rows(t)); total += n; done += g
         if g and g < n: print("partial", t, g, n)
     print(f"{done}/{total} rows, {bad} problem(s)")
 if __name__ == "__main__":
