@@ -22,3 +22,7 @@
   mismatched `.sig` is ignored.
   A copied `.sig` gives chunk hashes of another pak, so a mismatch is the likely cause (inferred, not traced).
 - Next test: remove our `.sig`, launch option `-fileopenlog`. No third-party DLL, no original file touched. Untested in game.
+
+## Pilot 2 result: DELIVERED (2026-11-25, user screenshot of the title screen)
+- `~mods\zz_LALRetrans_P.pak` with no `.sig` + Steam launch option `-fileopenlog`: title menu shows `NEW GAME [PILOT]`.
+  UI table confirmed on screen; the scenario table (present-day chapter lines) is not yet confirmed on screen.
