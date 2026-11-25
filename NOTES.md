@@ -37,3 +37,8 @@
 ## Integration to-do
 - 02Sf xeno life-form -> alien life-form (4 rows) to match TipsDesc 2060.
 - Single decisions pending user: see loc/puns_*.md; あいぃ (01Genshi/08Last).
+
+## Audit round (2026-11-25), replaces the first 1.0 zip
+- Second read of every table against the Japanese, English-only cold reads (twice for every story chapter), walkthrough check of puzzles.
+- Last cold reads: 0 misleading lines; remaining confusing ones fixed or listed in loc/puns_*.md. build.py locks puzzle answers.
+- Width: only 1 row exceeds the widest of 5 European languages for its class (01Genshi cry). Full build not yet run in game.
