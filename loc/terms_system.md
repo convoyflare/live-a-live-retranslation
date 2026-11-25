@@ -36,7 +36,19 @@ None of the old names occurs in the story tables (searched storyA, storyB, scena
 ## Settled in review (was Unsure)
 Kept: Voice Heart; 御館/お館 Master (matches 07Bakuma); Youngster; Lawless; Corporal. Encage, Sword View, Death Cross, Shiraki-Style; sound-word skills romanised.
  Kung fu enemy skills and the One/Two/Three lines; Poissy, Odio Mole (facial mole, beside Eye and Mouth), Grangrass, Mandine, Pymli; joke names.
- Demon's Cloud, Axian Sword, Mono Stone (monolith pun: mono + stone), Body-Guarding Grass, 17 Diode, Fuxi (鳧徯, bird of the Shan Hai Jing).
+ Demon's Cloud, Axian Sword, Body-Guarding Grass, 17 Diode, Fuxi (鳧徯, bird of the Shan Hai Jing).
  Pleased to Meet You, Psycho!!, Hidden Sound, Sword Fight!
 ## Still doubtful (best guess)
-ウェザンブレード Wizen Blade, バベルノンキック Babelnon Kick, ミックマスター MIC Master, ポワッシー Poissy, ノルミック Gnomic.
+ウェザンブレード Wizen Blade (wizen is a real word; kept), ポワッシー Poissy (kept), ノルミック Gnomic Sword (kept; closest sound is "Normic"), ナギーベア Nagi Bear, ミックマスター Mix Master.
+## Renamed in audit
+SkillName: Babelnon Kick -> Babylon Kick | MIC Master -> Mix Master | Fire/Water Escape Art -> Fire/Water Evasion Art | Brain Short -> Brain Short-Circuit |
+ Cat Trick -> Startling Clap | Queue Whip -> Pigtail Whip | Koppo Teppo -> Koppo Cannon | Keruruu Showa -> Keruruu Chant | Nanban Pipe -> European Pipe |
+ Two-Sword Kesa Slash -> Two-Sword Shoulder Cut | Two-Sword Swallow Return -> Twin Swallow Reversal | Mysterious Shakuhachi -> Mysterious Bamboo Flute |
+ One: Root of Man's Evil -> One: The Root of Man's Evil | Two: Bold, Dandy Fellow -> Two: A Bold, Dashing Man | Three: Struck Down Well -> Three: Justice Well Done |
+ Ribbit Ribbit -> Croak Croak | Dorya-Lariat -> Hraaah Lariat
+ItemName: Mono Stone -> Monolithic Stone | Boing Venus -> Busty Venus | Power Wrist -> Power Wristband | Buribari Bone Axe -> Whooshing Bone Axe
+EnemyName: Naggy Bear -> Nagi Bear (also TipsDesc 3)
+UI: 能力詳細 Attributes -> Stat Details (属性 keeps Attributes) | Check Elephant/Mask -> Touch Elephant/Mask | Jump Over -> Jump Across | Ride -> Get On
+TipsTitle, TutorialPageTitle: Synthesizer -> Item Synthesizer | Karakuri -> Mechanisms | Command Cursor Memory -> Battle Cursor Memory (as in the settings) |
+ Awaiting the Crazy Bunch 1/2 -> Preparing for the Attack 1/2
+Wording: 対X技 "Against X skills" | カラクリ (common noun) mechanism / mechanical, as in 07Bakuma | 食らわせる "delivers" | Koppo capitalised | 流体アンドロイド Fluid Android
