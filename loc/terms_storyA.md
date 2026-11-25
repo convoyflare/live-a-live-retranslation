@@ -34,12 +34,11 @@
 ほお、｛item｝じゃな -> Ho, it is ... | ｛item｝…か -> ..., huh... | 空…か Empty, huh... | もぬけの殻 Empty... | 鍵がかかっている It is locked.
 ## Names not in terms_system.md
 禁断の地 -> Forbidden Land | ゴールド (horse) -> Gold | ホイ飯店 -> Hoi Restaurant | ソウズ、マンズ -> So Zu, Man Zu | ワン・タンナベ拳 -> Wan Tan Na Bei
-怒髪天突拳 -> Heaven-Piercing Rage Fist | 隠れ身の術 -> Art of Concealment | 秘技百回し -> Secret technique, Hundred Spins | ネズミ小僧 -> Rat Boy
+怒髪天突拳 -> Heaven-Piercing Rage Fist | 隠れ身の術 -> Art of Concealment | 秘技百回し -> Secret technique, Hundred Spins | ネズミ小僧 -> Rat Thief
 第７騎兵隊 -> 7th Cavalry | 日の本 -> Japan | 体力 / 速度 / 力 (training) -> stamina / speed / power
 ## Unsure
-- 07Bakuma 157: 山 + 下/元 = the chief's surname; the pun is lost with literal passwords.
-- 07Bakuma 553: けっこん　おめでとり～ (wordplay on おめでとう / bird) -> Happy marriaaage!
-- 07Bakuma 454 三級品だぁ, 711-712 かあ～～つ / したらな (read as "katsu" and "see you").
+- 07Bakuma 553: けっこん　おめでとり～ (deformed おめでとう) -> Congratulations on your marriaaage!
+- 07Bakuma 454 三級品だぁ -> I'm only third-rate!!, 711-712 かあ～～つ / したらな -> Haaaaah......!! / See you! (audit, best guess)
 - 00Chusei 140-141: 気になる / 木になる pun -> "takes root in your mind" / "Speaking of taking root, the fruit that grows on that tree..." (audit).
 - 04Seibu 203: サクセズ / サクセス pun flattened because the place is already "Success Town".
-- 03Kunfu 483-484: もも / 桃まん wordplay -> "Pea... It is a peach bun".
+- 03Kunfu 482-484: もも / 桃まん wordplay -> "Bu... / Buns... / It is a peach bun..." (audit).

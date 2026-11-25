@@ -16,3 +16,5 @@
 - 00 Streibough: contracted, curt, then てめえ rough. Oersted, Alethea, King, Minister, Uranus, Hasshe: uncontracted. Townsfolk: plain polite.
 - 01 Pogo: cries only.
 - 06 Akira: rough, curt, contracted. Matsu: gruff, short, trailing off. Tobei: cheerful old scholar, full sentences. Taeko: brisk, big-sisterly. Kaori: gentle, plain. Kids: contracted. Director: mild, grandmotherly. Livingstill: polite, smug, uncontracted. Unryu: solemn, ", keru". Yamazaki: military, scornful. W-1 / Taroimo: CAPITALS.
+- 07 Oboromaru, Hayate, Master: terse, formal, uncontracted. Ode Iou, Amakusa, Yodogimi: haughty or polite, uncontracted. Ryoma: warm, casual, contracted. Gennai: courtier plus stretched English. Goemon: one stretched vowel. Clan men: short barked formal lines.
+- 03 Shifu: kindly, formal, uncontracted. Lei: rough, contracted, "geezer" (Master only at his death). Yun: polite, contracted, "Master". Hong: simple, contracted, "Master", ", cha". Ou Di Wan Lee: formal, cold. 老師様 = "Shifu"; お師匠 = "Master".
