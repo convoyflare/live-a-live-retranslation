@@ -28,3 +28,5 @@ Lucretius the carp (Kansai dialect): coarse, casual, contracted, no dialect spel
 08Last クッ… -> Kuh... (as 03, 07) | ウキ -> Ook (audit) | 流石でござる… -> Impressive indeed...
 ## Still doubtful (best guess)
 - 06Mirai 374: "the <s-name=item>!" (tag fixed by the official row) beside "<art-s-name=item>!" elsewhere.
+## Cold-read fixes (settled)
+医務室 / 治療室 -> treatment room | 通信技師 / 通信士 -> communications officer | 迷宮 (知) -> dungeon, as on the map | カイロウ -> this dungeon's corridor of "Time" | 船内マップ -> Ship Map | 牙 (Behemoth) -> fangs | 待機 (skill) -> Charge | たい焼き -> taiyaki (glossed: fish-shaped cakes)
