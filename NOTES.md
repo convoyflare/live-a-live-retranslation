@@ -9,3 +9,9 @@
 - Delivery (NOT yet tested in game): `Content/Paks/~mods/zz_LALRetrans_P.pak` + a same-named copy of the game's `.sig`.
   If it works, also test without the `.sig`, since shipping one means shipping a game file.
 - Pilot: `tools/build_pilot.py`.
+
+## Pilot installed, Nexus survey (2026-11-25)
+- Pilot pak + copied .sig installed in `Content\Paks\~mods` (hashes match). In-game result pending.
+- Nexus has 5 Live A Live mods; none is an English retranslation. Reported by authors, not tested by us:
+  mod 5 (Ukrainian): pak signatures ARE checked; without UniversalSigBypasser an unsigned patch is silently ignored.
+  mod 4 (Thai): replaces files and has the user delete the game's `.sig`. Mods 2 and 3 pages not opened.
