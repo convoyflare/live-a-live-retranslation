@@ -5,7 +5,7 @@ Faithful English translation of the Japanese script. Root: `C:\Users\<user>\Docu
 `python tools/lal_tl.py view 05Gendai --en` next to `loc/batches/05Gendai.tsv`.
 
 ## Hard rules
-- Never touch the game, its folder, or `C:\Users\<user>\Documents\FF Pixel Remaster Fix`. No git commands, no installs, no tool edits.
+- Never touch the game, its folder, or `Documents\FF Pixel Remaster Fix` / `Documents\FF Resonance Retranslation`. No git commands, no installs, no tool edits.
 - Write only: `loc/batches/<table>_NNN.tsv`, `loc/translations_<your part>.json` (through the tool), `loc/terms_<your part>.md`.
 - Translate every line yourself by reading it. No scripted/bulk substitution, and never copy the official English as a shortcut.
   View with `--en` only to settle names, menu wording and how tags are used; the meaning always comes from the Japanese.
