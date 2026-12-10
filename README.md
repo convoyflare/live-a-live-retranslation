@@ -116,8 +116,8 @@ The license covers only convoyflare's own work. Game content stays under its own
 LIVE A LIVE and all related content belong to Square Enix and its licensors. This is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by or sponsored by Square Enix or Anthropic.
 
 - It contains no original game files or executables, only the modified text tables needed for the translation.
-- It is free and must never be sold, bundled into paid content or put behind a paywall.
-- It is provided without warranty of any kind. Use it at your own risk.
+- This mod is free. convoyflare does not sell it or accept payment for it.
+- It is provided as is, without warranty of any kind, and convoyflare is not liable for any claim or damage arising from its use. Use it at your own risk.
 - If a rights holder asks for its removal, it will be taken down. Rights holders can make contact through the [Nexus Mods page](https://www.nexusmods.com/livealive/mods/6).
 
 **Official sources:** this GitHub repository and the [Nexus Mods page](https://www.nexusmods.com/livealive/mods/6) are the only official sources. Copies published anywhere else are not by convoyflare.

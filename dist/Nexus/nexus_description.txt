@@ -43,6 +43,6 @@ AI-assisted: the translation, review and checks were produced with Claude (Anthr
 Japanese joke and reference notes: livealive.client.jp. Puzzle checks: RPG Site, Samurai Gamers, Gamer Journalist. Translation produced with Claude (Anthropic).
 
 [b]Legal notice[/b]
-LIVE A LIVE and all related content belong to Square Enix and its licensors. This is an unofficial, non-commercial fan project, not affiliated with, endorsed by or sponsored by Square Enix or Anthropic. It contains no original game files or executables, only the modified text tables needed for the translation. It is free and must never be sold or put behind a paywall. Provided without warranty; use at your own risk. If a rights holder asks for its removal, it will be taken down.
+LIVE A LIVE and all related content belong to Square Enix and its licensors. This is an unofficial, non-commercial fan project, not affiliated with, endorsed by or sponsored by Square Enix or Anthropic. It contains no original game files or executables, only the modified text tables needed for the translation. This mod is free; convoyflare does not sell it or accept payment for it. Provided as is, without warranty, and convoyflare is not liable for any claim or damage arising from its use; use at your own risk. If a rights holder asks for its removal, it will be taken down.
 
 [b]Official sources:[/b] this Nexus Mods page and the GitHub repository above are the only official sources. Copies published anywhere else are not by convoyflare.
