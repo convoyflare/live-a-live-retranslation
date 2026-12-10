@@ -3,6 +3,8 @@
 /*
 !/.gitignore
 !/NOTES.md
+!/README.md
+!/LICENSE
 !/tools/
 /tools/*
 !/tools/*.py
