@@ -1,6 +1,6 @@
 # LIVE A LIVE retranslation: worker brief
 
-Faithful English translation of the Japanese script. Root: `C:\Users\<user>\Documents\Live A Live Retranslation`. Run from there with
+Faithful English translation of the Japanese script. Root: this project folder (`Documents\Live A Live Retranslation`). Run from there with
 `python tools/lal_tl.py ...` and `PYTHONIOENCODING=utf-8`. Read `loc/glossary.md`, `loc/voice_guide.md` and, as the approved model of tone,
 `python tools/lal_tl.py view 05Gendai --en` next to `loc/batches/05Gendai.tsv`.
 
